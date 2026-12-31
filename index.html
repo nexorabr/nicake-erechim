@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Nicake | Confeitaria em Erechim</title>
+<meta name="description" content="Tortas, bolos e doces finos da Nicake, no Centro de Erechim. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--mar:#10244a;--mar2:#0a1832;--neon:#ffd79a;--mor:#c42a3f;--cre:#fbf3e3;--tin:#1a2540;--az:#3b58a8}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Figtree,sans-serif;color:var(--tin);background:var(--cre);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bodoni Moda',serif;font-weight:700;line-height:1.05}
+.w{padding:0 22px;max-width:1120px;margin:0 auto}
+.btn{display:inline-block;background:var(--mor);color:#fff;font-weight:700;text-decoration:none;padding:15px 22px;border-radius:4px;letter-spacing:.02em}
+.btn.l{background:transparent;border:2px solid var(--neon);color:var(--neon)}
+.tag{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mor);margin-bottom:12px}
+.esc .tag{color:var(--neon)}
+section{padding:64px 0}
+.esc{background:var(--mar);color:var(--cre)}
+/* topo */
+.topo{background:var(--mar2);color:var(--cre);padding:0}
+.topo .foto{aspect-ratio:4/4.6;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:34px 22px 48px}
+.topo h1{font-size:clamp(44px,13vw,86px);font-style:normal}
+.topo h1 em{color:var(--neon);font-weight:500}
+.topo p{margin:18px 0 26px;font-size:19px;max-width:30em}
+.nota{display:flex;gap:14px;align-items:center;margin-top:26px;font-size:15px;opacity:.95}
+.nota b{font-family:'Bodoni Moda',serif;font-size:40px;color:var(--neon);font-weight:700}
+.bar{background:var(--mor);color:#fff;font-weight:700;padding:14px 22px;text-align:center;font-size:15px}
+/* vitrine */
+.vit h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2,.casa h2{font-size:clamp(34px,9vw,56px);margin-bottom:12px}
+.vit .intro{margin-bottom:30px;max-width:34em}
+.it{margin-bottom:46px}
+.it .pic{aspect-ratio:4/5;overflow:hidden;border-radius:2px}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it h3{font-size:29px;margin:16px 0 6px}
+.it p{margin-bottom:14px;max-width:30em}
+.it .btn{padding:12px 18px;font-size:15px}
+/* neon */
+.neon{text-align:center;padding:76px 0}
+.neon p{font-family:'Bodoni Moda',serif;font-style:italic;font-weight:500;font-size:clamp(36px,10vw,76px);line-height:1.12;color:var(--neon);text-shadow:0 0 22px rgba(255,215,154,.45)}
+.neon small{display:block;margin-top:20px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#cdd7ee}
+/* casa */
+.casa .pic{aspect-ratio:4/3;overflow:hidden;margin:22px 0}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa ul{list-style:none;padding:0}
+.casa li{padding:12px 0;border-top:1px solid rgba(255,255,255,.22)}
+/* galeria */
+.gal .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px}
+.gal .g div{aspect-ratio:3/4;overflow:hidden}
+.gal .g div:nth-child(1){grid-column:span 2;aspect-ratio:4/3}
+.gal .g img{width:100%;height:100%;object-fit:cover}
+/* dep */
+.dep{background:#eaf0fb}
+.dep blockquote{background:#fff;border-left:5px solid var(--mor);padding:22px;margin-top:18px}
+.dep blockquote p{font-size:18px}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--az)}
+.dep .est{color:var(--mor);letter-spacing:.2em;margin-bottom:8px}
+/* pedido */
+.ped form{background:var(--cre);color:var(--tin);padding:24px;margin-top:20px;border-radius:4px}
+.ped fieldset{border:0;padding:0;margin-bottom:16px;display:grid;gap:10px}
+.ped legend{font-family:'Bodoni Moda',serif;font-weight:700;font-size:24px;margin-bottom:12px}
+.ped label{display:flex;gap:10px;align-items:center;padding:12px 14px;border:2px solid #cfd6e6;border-radius:4px;background:#fff}
+.ped label:has(input[type=checkbox]:checked){border-color:var(--mor);background:#fde9ec;color:var(--tin)}
+.ped label:has(:focus-visible){outline:3px solid var(--az)}
+.ped input[type=text]{width:100%;padding:13px;border:2px solid #cfd6e6;margin:8px 0 14px;font:inherit;border-radius:4px}
+.ped [data-msg]{background:#fff;border:1px dashed var(--az);padding:14px;margin-bottom:16px;font-size:15px}
+.ped .btn{display:block;text-align:center}
+/* duv */
+details{border-top:1px solid #c3cbe0;padding:4px 0}
+details p{padding:0 0 16px;max-width:34em}
+summary{padding:16px 0;font-weight:700;cursor:pointer}
+/* hor */
+.hor{background:var(--mar2);color:var(--cre);padding-bottom:110px}
+.hor .tag{color:var(--neon)}
+.hor table{width:100%;border-collapse:collapse;margin:18px 0 26px}
+.hor td{padding:11px 0;border-top:1px solid rgba(255,255,255,.22)}
+.hor td:last-child{text-align:right}
+.hor address{font-style:normal;margin-bottom:22px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+@media(min-width:900px){
+ body{font-size:18px}
+ .topo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:stretch;min-height:640px}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .topo .tx{padding:70px 6vw;display:flex;flex-direction:column;justify-content:center;max-width:none}
+ .vit .grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+ .vit .it:nth-child(n+4){}
+ .casa .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+ .casa .pic{margin:0}
+ .gal .g{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .gal .g div:nth-child(1){grid-column:span 2;aspect-ratio:auto}
+ .dep .lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ .ped .w{max-width:760px}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="topo">
+ <div class="foto"><img src="img/f2.jpg" alt="Fatia de torta com calda de frutas vermelhas e morango" width="1024" height="1536" fetchpriority="high"></div>
+ <div class="tx">
+  <p class="tag" data-abre="0" style="color:var(--neon);margin:0 0 14px">Confeitaria &middot; Centro de Erechim</p>
+  <h1 data-abre="1">Torta boa<br>pede <em>mais<br>uma fatia.</em></h1>
+  <p data-abre="2">Tortas, bolos e doces finos da Nicake. Escolha o que vai hoje e mande o pedido pelo WhatsApp.</p>
+  <div data-abre="3" data-cta-topo><a class="btn" data-btn href="#pedido">Montar meu pedido</a></div>
+  <div class="nota" data-abre="4"><b>4,8</b><span>nota no Google, de 172 avaliações</span></div>
+ </div>
+</header>
+<div class="bar">Fatias de torta, bolos e doces finos</div>
+
+<section class="vit"><div class="w">
+ <p class="tag">A vitrine</p><h2>O que tem na Nicake</h2>
+ <p class="intro">Cinco jeitos de adoçar o dia. Toque em pedir e a mensagem já sai pronta no WhatsApp.</p>
+ <div class="grade">
+ <div class="it" data-entra="foto"><div class="pic"><img src="img/f2-fatia.jpg" alt="Fatia de torta com calda de frutas vermelhas" loading="lazy"></div>
+  <h3>Torta de frutas vermelhas</h3><p>Fatia com calda de frutas vermelhas e morango fresco por cima. Para o café da tarde que vale a ida.</p>
+  <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5554996571514?text=Oi%2C%20Nicake!%20Vim%20pelo%20site%20e%20quero%20a%20torta%20de%20frutas%20vermelhas.">Pedir esta</a></div>
+ <div class="it" data-entra="foto"><div class="pic"><img src="img/f3-fatia.jpg" alt="Fatia de torta de morango com chocolate" loading="lazy"></div>
+  <h3>Torta de morango com chocolate</h3><p>Morangos inteiros no recheio, base de chocolate e chantilly por cima. Dá vontade de levar duas.</p>
+  <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5554996571514?text=Oi%2C%20Nicake!%20Vim%20pelo%20site%20e%20quero%20a%20torta%20de%20morango%20com%20chocolate.">Pedir esta</a></div>
+ <div class="it" data-entra="foto"><div class="pic"><img src="img/f4.jpg" alt="Bandeja de doces finos com morango e chocolate" loading="lazy"></div>
+  <h3>Doces finos</h3><p>Bandeja de doces com morango e chocolate, para servir na mesa ou presentear quem você gosta.</p>
+  <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5554996571514?text=Oi%2C%20Nicake!%20Vim%20pelo%20site%20e%20quero%20os%20doces%20finos.">Pedir esta</a></div>
+ <div class="it" data-entra="foto"><div class="pic"><img src="img/f5.jpg" alt="Bolo com cobertura crocante e fio de chocolate" loading="lazy"></div>
+  <h3>Bolos</h3><p>Bolo de chantilly com cobertura crocante e fio de chocolate. Para aniversário, domingo em família ou sem motivo nenhum.</p>
+  <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5554996571514?text=Oi%2C%20Nicake!%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20bolos.">Pedir este</a></div>
+ <div class="it" data-entra="foto"><div class="pic"><img src="img/f0-pote.jpg" alt="Sobremesa no pote Nicake" loading="lazy"></div>
+  <h3>Sobremesa no pote</h3><p>Camadas de creme e calda no potinho da casa. Para levar na mão e comer onde quiser.</p>
+  <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5554996571514?text=Oi%2C%20Nicake!%20Vim%20pelo%20site%20e%20quero%20a%20sobremesa%20no%20pote.">Pedir esta</a></div>
+ </div>
+</div></section>
+
+<section class="neon esc"><div class="w"><p data-palavras>doces, sabor, carinho e amor</p><small>Escrito no neon da parede da Nicake</small></div></section>
+
+<section class="casa esc" style="padding-top:0"><div class="w"><div class="cols">
+ <div data-entra="foto"><div class="pic"><img src="img/f1.jpg" alt="Parede azul com neon e a mesa de tortas da Nicake" loading="lazy" style="object-position:50% 60%"></div></div>
+ <div><p class="tag">A casa</p><h2>Vem tomar um café com a gente</h2>
+ <p>Mesa cheia de torta, luz de neon e um canto para sentar. Quem foi de Passo Fundo até Erechim só para conhecer disse que valeu a viagem.</p>
+ <ul style="margin-top:18px"><li>R. Espírito Santo, 1290, Centro, Erechim - RS</li><li>Aberto de segunda a sábado</li><li>Pedidos pelo WhatsApp (54) 99657-1514</li></ul></div>
+</div></div></section>
+
+<section class="gal"><div class="w"><p class="tag">Galeria</p><h2>Cada fatia, um motivo</h2>
+ <div class="g">
+  <div><img src="img/f1-vitrine.jpg" alt="Mesa de tortas na Nicake" loading="lazy"></div>
+  <div><img src="img/f3-topo.jpg" alt="Torta com morangos e chocolate" loading="lazy"></div>
+  <div><img src="img/f2-topo.jpg" alt="Torta com calda e morangos" loading="lazy"></div>
+  <div><img src="img/f4-morango.jpg" alt="Doces com morango" loading="lazy"></div>
+  <div><img src="img/f5-nozes.jpg" alt="Cobertura crocante do bolo" loading="lazy"></div>
+ </div></div></section>
+
+<section class="dep"><div class="w"><p class="tag">Quem já foi</p><h2>Quem deu 5 estrelas</h2>
+ <div class="lista">
+ <blockquote data-entra="sobe"><div class="est">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Saímos de Passo Fundo para conhecer esse lugar em Erechim. Valeu a pena, lugar muito aconchegante, fatias de tortas deliciosas, difícil escolher qual pegar.<br>Atendimento bom, banheiros limpos, ambiente agradável.<br>Super recomendo, nota 10.</p><cite>João H., no Google</cite></blockquote>
+ <blockquote><div class="est">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Os bolos sao maravilhosos, a torta "marta rocha" me fez voltar no tempo... Aquele gostinho de familia,  bolo feito com ingredientes "de verdade". A banoffe estava perfeita. O atendimento é maravilhoso.</p><cite>Tathiana H., no Google</cite></blockquote>
+ <blockquote><div class="est">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>São simplesmente maravilhosos, para além de tudo ser absurdamente bom ainda são muito simpáticos!! Recomendo demais. Muito saboroso e de muita qualidade</p><cite>Betina G., no Google</cite></blockquote>
+ <blockquote><div class="est">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Sensacional! Atendimento excelente, tortas maravilhosas! Sabro inigualável, pois percebe-se o uso de ingredientes de qualidade. Voltaremos, com certeza!</p><cite>Sabrine A., no Google</cite></blockquote>
+ </div></div></section>
+
+<section class="ped esc" id="pedido"><div class="w"><p class="tag">Monte o pedido</p><h2>O que vai hoje?</h2>
+ <p>Marque o que você quer e a mensagem se escreve sozinha.</p>
+ <form data-pedido="5554996571514" data-oi="Oi, Nicake! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Escolha o que quiser</legend>
+   <label><input type="checkbox" value="fatias de torta" checked>Fatias de torta</label>
+   <label><input type="checkbox" value="bolo">Bolo</label>
+   <label><input type="checkbox" value="doces finos">Doces finos</label>
+   <label><input type="checkbox" value="sobremesa no pote">Sobremesa no pote</label>
+  </fieldset>
+  <label for="det" style="border:0;padding:0;background:none;font-weight:700">Algum detalhe? (opcional)</label>
+  <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Nicake! Vim pelo site e quero fazer um pedido.</p>
+  <a class="btn" data-btn data-envia target="_blank" rel="noopener" href="https://wa.me/5554996571514">Enviar no WhatsApp</a>
+ </form></div></section>
+
+<section class="duv"><div class="w"><p class="tag">Dúvidas</p><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site ou toque em "Pedir" em qualquer item. A conversa abre no WhatsApp da Nicake com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a Nicake passa na conversa, de acordo com o que você escolher.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De terça a sábado, das 9h às 12h e das 13h30 às 18h55 (terça abre às 9h30). Segunda, das 14h às 17h. Domingo fechado.</p></details>
+ <details><summary>Dá para ir até a loja?</summary><p>Dá sim: R. Espírito Santo, 1290, Centro, Erechim. É só chegar e escolher a fatia.</p></details>
+</div></section>
+
+<section class="hor"><div class="w"><p class="tag">Horário e endereço</p><h2>Venha quando quiser</h2>
+ <table>
+  <tr><td>Segunda</td><td>14h às 17h</td></tr>
+  <tr><td>Terça</td><td>9h30 às 12h, 13h30 às 18h55</td></tr>
+  <tr><td>Quarta a sábado</td><td>9h às 12h, 13h30 às 18h55</td></tr>
+  <tr><td>Domingo</td><td>Fechado</td></tr>
+ </table>
+ <address>R. Espírito Santo, 1290 &middot; Centro &middot; Erechim - RS<br>WhatsApp (54) 99657-1514</address>
+ <a class="btn l" data-btn target="_blank" rel="noopener" href="https://maps.google.com/?cid=16400131119140490007">Ver no mapa</a>
+</div></section>
+<a class="btn fixo" data-btn target="_blank" rel="noopener" href="https://wa.me/5554996571514?text=Oi%2C%20Nicake!%20Vim%20pelo%20site.">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.querySelector('.fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
